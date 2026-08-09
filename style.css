@@ -1,0 +1,167 @@
+:root {
+  --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  --card-bg: rgba(255, 255, 255, 0.05);
+  --btn-bg: #22d3ee;
+  --btn-hover: #06b6d4;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  
+  --win-color: #4ade80;
+  --win-bg: rgba(74, 222, 128, 0.15);
+  --win-border: rgba(74, 222, 128, 0.3);
+  
+  --lose-color: #f87171;
+  --lose-bg: rgba(248, 113, 113, 0.15);
+  --lose-border: rgba(248, 113, 113, 0.3);
+
+  --tie-color: #facc15;
+  --tie-bg: rgba(250, 204, 21, 0.15);
+  --tie-border: rgba(250, 204, 21, 0.3);
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-weight: 600;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-gradient);
+  color: var(--text-main);
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2.25rem;
+  color: var(--text-main);
+  letter-spacing: -0.025em;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Score Display Card */
+#scoredisplay {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 320px;
+  background: var(--card-bg);
+  padding: 12px 24px;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 1.5rem;
+  box-sizing: border-box;
+  font-size: 1.1rem;
+  color: var(--text-muted);
+}
+
+#scoredisplay strong {
+  color: var(--text-main);
+  font-size: 1.25rem;
+}
+
+.choices {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.choices button {
+  font-size: 3rem;
+  width: 90px;
+  height: 90px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--btn-bg);
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 14px 0 rgba(34, 211, 238, 0.39);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.choices button:hover {
+  background-color: var(--btn-hover);
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 6px 20px 0 rgba(6, 182, 212, 0.5);
+}
+
+.choices button:active {
+  transform: translateY(0) scale(0.98);
+}
+
+#playerdisplay, #computerdisplay {
+  font-size: 1.1rem;
+  margin: 6px 0;
+  color: var(--text-muted);
+  background: var(--card-bg);
+  padding: 12px 24px;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  width: 100%;
+  max-width: 320px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+#resultdisplay {
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-top: 12px;
+  padding: 14px 28px;
+  border-radius: 12px;
+  text-align: center;
+  width: 100%;
+  max-width: 320px;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: var(--card-bg);
+  color: var(--text-muted);
+  box-sizing: border-box;
+}
+
+/* Reset Button */
+#resetbtn {
+  margin-top: 20px;
+  background: transparent;
+  border: 1px solid var(--text-muted);
+  color: var(--text-muted);
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+#resetbtn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-main);
+  border-color: var(--text-main);
+}
+
+.winText {
+  color: var(--win-color) !important;
+  background-color: var(--win-bg) !important;
+  border-color: var(--win-border) !important;
+  box-shadow: 0 0 20px rgba(74, 222, 128, 0.2);
+}
+
+.loseText {
+  color: var(--lose-color) !important;
+  background-color: var(--lose-bg) !important;
+  border-color: var(--lose-border) !important;
+  box-shadow: 0 0 20px rgba(248, 113, 113, 0.2);
+}
+
+.tieText {
+  color: var(--tie-color) !important;
+  background-color: var(--tie-bg) !important;
+  border-color: var(--tie-border) !important;
+  box-shadow: 0 0 20px rgba(250, 204, 21, 0.2);
+}

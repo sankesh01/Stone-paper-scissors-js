@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>ROCK-PAPER-SCISSORS</h1>
+    
+    <!-- Score Tracker Banner -->
+    <div id="scoredisplay">
+        <span>PLAYER: <strong id="playerscore">0</strong></span>
+        <span>COMPUTER: <strong id="computerscore">0</strong></span>
+    </div>
+
+    <div class="choices">
+        <button onclick="playGame('rock')">🪨</button>
+        <button onclick="playGame('paper')">📃</button>
+        <button onclick="playGame('scisor')">✂️</button>
+    </div>
+    
+    <div id="playerdisplay">PLAYER: -</div>
+    <div id="computerdisplay">COMPUTER: -</div>
+    <div id="resultdisplay">CHOOSE YOUR MOVE</div>
+    
+    <button id="resetbtn" onclick="resetScore()">Reset Score</button>
+
+    <script src="index.js"></script>
+</body>
+</html>
